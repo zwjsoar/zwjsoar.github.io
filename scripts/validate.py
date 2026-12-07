@@ -82,7 +82,7 @@ def main():
   else:check(not d.meta.get('citation_pdf_url'),'Private/unconfigured PDF metadata: '+r['id'])
   if r['collection']!='other':
    abstract='\n\n'.join(b['text'] for b in r['body'] if b['source_block'] in r['abstract_source_blocks'])
-   check(work.get('abstract')==abstract,'Abstract mismatch: '+r['id'])
+   check(work.get('abstract','')==abstract,'Abstract mismatch: '+r['id'])
    check(d.meta.get('citation_author')==m['authors'],'Highwire author order: '+r['id'])
    check([a['name'] for a in work['author']]==m['authors'],'Schema author order: '+r['id'])
    if r.get('publication_status')=='conditionally_accepted' or r['collection']=='conditional':
@@ -94,7 +94,9 @@ def main():
     check(d.meta.get('citation_publication_date',[])==([expected_date] if expected_date else []),'Forthcoming date: '+r['id'])
     if not expected_date:check('datePublished' not in work,'Unassigned publication date: '+r['id'])
    else:check(d.meta.get('citation_publication_date')==[m.get('publication_date',m['publication_year'])],'Date: '+r['id'])
-   check(d.meta.get('citation_title')==[''.join(d.h1).strip()],'Title identity: '+r['id'])
+   check(d.meta.get('citation_title')==[m.get('title',r['title'])],'Citation title: '+r['id'])
+   expected_title=r['title'] if r['publication_kind']=='Editorial' else m.get('title',r['title'])
+   check(''.join(d.h1).strip()==expected_title,'Title identity: '+r['id'])
   if r['collection']=='refereed' and r.get('publication_status')!='conditionally_accepted':
    if m.get('doi'):
     check(d.meta.get('citation_doi')==[m['doi']],'DOI: '+r['id'])

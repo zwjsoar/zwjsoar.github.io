@@ -238,7 +238,7 @@ raw_qmd('zh/index.qmd','个人简介',zh,lang='zh-Hans',header_extra='<script ty
 # Each paper is a complete static document; lists are crawlable browse indexes.
 for rec in PAPERS:
  base='working-papers' if rec['collection']=='working' else 'publications';page='working-papers' if rec['collection']=='working' else 'publication'
- m=rec['metadata'];paper_title=m.get('title',rec['title']) if m else rec['title']
+ m=rec['metadata'];paper_title=rec['title'] if rec['publication_kind']=='Editorial' else (m.get('title',rec['title']) if m else rec['title'])
  abstract_blocks=[b for b in rec['body'] if b['source_block'] in rec.get('abstract_source_blocks',[])]
  abstract='\n\n'.join(b['text'] for b in abstract_blocks)
  body='<p class="publication-kind">'+H(rec['publication_kind'])+'</p>'
@@ -266,6 +266,9 @@ for rec in PAPERS:
   extras=[b for b in rec['body'] if b not in abstract_blocks and b not in keyword_blocks]
   if extras:body+='<section class="paper-supporting"><h2>Related material</h2>'+blocks(extras,page)+'</section>'
   body+=figures(rec,True)
+ elif rec['publication_kind']=='Editorial':
+  body+='<section class="paper-abstract" aria-labelledby="overview-heading"><h2 id="overview-heading">Overview</h2><p>'+H(SUMMARIES[rec['id']])+'</p></section>'
+  body+=blocks(rec['body'],page)+'<p class="abstract-unavailable">This editorial has no published abstract.</p>'
  else:body+='<p class="abstract-unavailable">No abstract was supplied on the original site for this item.</p>'
  body+='<p class="return-link"><a href="/'+base+'/index.html#'+rec['id']+'">Back to '+('Selected Working Papers' if rec['collection']=='working' else 'Publications')+'</a></p>'
  head=build_metadata(rec,abstract)
