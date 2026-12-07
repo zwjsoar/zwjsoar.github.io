@@ -275,13 +275,5 @@
     "owner_approved_document_pdf": true,
     "document_id": "nanyang-awards-2026",
     "pdf_role": "archival_document"
-  },
-  {
-    "target": "papers/mitigating-emerging-and-large-scale-risks/paper.pdf",
-    "sha256": "236db782b0ce7c011f31647d972e68a65237b64fce966df37a02a6bea6f2defa",
-    "usage": "Main paper PDF. Published Cambridge University Press editorial, DOI 10.1017/S1748499526100451, supplied and authorized for website publication by the owner on 2026-12-07. Original bytes preserved.",
-    "owner_approved_paper_pdf": true,
-    "paper_id": "refereed-27",
-    "pdf_role": "main"
   }
 ]
