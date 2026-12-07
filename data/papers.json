@@ -1,5 +1,111 @@
 [
   {
+    "id": "refereed-27",
+    "slug": "mitigating-emerging-and-large-scale-risks",
+    "collection": "refereed",
+    "display_number": 27,
+    "display_order": 0,
+    "title": "[Editorial] Mitigating emerging and large-scale risks",
+    "citation": {
+      "tag": "p",
+      "text": "[27] Arnold, S., Chong, W. F., Linders, D., Xu, M., and Zhu, W. (2026). [Editorial] Mitigating emerging and large-scale risks. Annals of Actuarial Science, 20(3), 473–478.",
+      "html": "<p>[27] Arnold, S., Chong, W. F., Linders, D., Xu, M., and Zhu, W. (2026). [Editorial] Mitigating emerging and large-scale risks. Annals of Actuarial Science, 20(3), 473–478.</p>",
+      "source_block": 10003
+    },
+    "body": [
+      {
+        "tag": "p",
+        "text": "Keywords: catastrophic risk; climate risk; cyber risk; longevity risk; systematic risks",
+        "html": "<p><strong>Keywords:</strong> catastrophic risk; climate risk; cyber risk; longevity risk; systematic risks</p>",
+        "source_block": 10004
+      }
+    ],
+    "figures": [],
+    "issues": [],
+    "metadata": {
+      "title": "Mitigating emerging and large-scale risks",
+      "authors": [
+        "Severine Arnold",
+        "Wing Fung Chong",
+        "Daniel Linders",
+        "Maochao Xu",
+        "Wenjun Zhu"
+      ],
+      "author_entities": [
+        {
+          "given": "Severine",
+          "family": "Arnold"
+        },
+        {
+          "given": "Wing Fung",
+          "family": "Chong"
+        },
+        {
+          "given": "Daniel",
+          "family": "Linders"
+        },
+        {
+          "given": "Maochao",
+          "family": "Xu"
+        },
+        {
+          "given": "Wenjun",
+          "family": "Zhu"
+        }
+      ],
+      "publication_year": "2026",
+      "publication_date": "2026-11",
+      "online_date": "2026-11-25",
+      "doi": "10.1017/S1748499526100451",
+      "journal_title": "Annals of Actuarial Science",
+      "type": "journal-article",
+      "publisher": "Cambridge University Press",
+      "volume": "20",
+      "issue": "3",
+      "page": "473-478",
+      "article_number": null,
+      "issn": [
+        "1748-4995",
+        "1748-5002"
+      ],
+      "source_url": "https://www.cambridge.org/core/journals/annals-of-actuarial-science/article/mitigating-emerging-and-largescale-risks/FF8303E6E59E3DE8F13BB9B17FCEB634",
+      "verified_on": "2026-12-07",
+      "provenance": "Title, author order, editorial classification, DOI, volume 20, special issue 3, November 2026, pages 473–478 and online publication date verified against the Cambridge Core article and owner-supplied published PDF on 2026-12-07. The publisher provides no abstract. The [Editorial] prefix is a website display label; the published title is retained in scholarly metadata."
+    },
+    "public_pdf": "papers/mitigating-emerging-and-large-scale-risks/paper.pdf",
+    "metadata_status": "verified_publisher_record_and_owner_supplied_published_pdf",
+    "abstract_source_blocks": [],
+    "keywords": "catastrophic risk; climate risk; cyber risk; longevity risk; systematic risks",
+    "schema_type": "ScholarlyArticle",
+    "publication_kind": "Editorial",
+    "display": {
+      "authors": "Arnold, S., Chong, W. F., Linders, D., Xu, M., and Zhu, W. (2026)",
+      "detail_authors": "Arnold, S., Chong, W. F., Linders, D., Xu, M., and Zhu, W.",
+      "publication": "Annals of Actuarial Science, 20(3), 473–478",
+      "notes": "",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1017/S1748499526100451"
+        },
+        {
+          "label": "PDF",
+          "url": "/papers/mitigating-emerging-and-large-scale-risks/paper.pdf"
+        }
+      ],
+      "provenance": "Added at the owner’s request on 2026-12-07, with [Editorial] display prefix, separate publication page, DOI and owner-supplied PDF; no SSRN placeholder."
+    },
+    "topics": [
+      "longevity",
+      "climate",
+      "finance"
+    ],
+    "publication_status": "published",
+    "source_origin": "owner_added",
+    "pdf_source_note": "Owner-supplied published Cambridge University Press PDF, DOI 10.1017/S1748499526100451; six pages, CC BY 4.0. Original bytes preserved.",
+    "visible": true
+  },
+  {
     "id": "refereed-26",
     "slug": "synergistic-policy-intervention-for-green-investment-and-bond-pricing-an-optimization-framework",
     "collection": "refereed",
