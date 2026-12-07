@@ -72,7 +72,7 @@
       "verified_on": "2026-12-07",
       "provenance": "Title, author order, editorial classification, DOI, volume 20, special issue 3, November 2026, pages 473–478 and online publication date verified against the Cambridge Core article and owner-supplied published PDF on 2026-12-07. The publisher provides no abstract. The [Editorial] prefix is a website display label; the published title is retained in scholarly metadata."
     },
-    "public_pdf": "papers/mitigating-emerging-and-large-scale-risks/paper.pdf",
+    "public_pdf": null,
     "metadata_status": "verified_publisher_record_and_owner_supplied_published_pdf",
     "abstract_source_blocks": [],
     "keywords": "catastrophic risk; climate risk; cyber risk; longevity risk; systematic risks",
@@ -90,7 +90,7 @@
         },
         {
           "label": "PDF",
-          "url": "/papers/mitigating-emerging-and-large-scale-risks/paper.pdf"
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FF8303E6E59E3DE8F13BB9B17FCEB634/S1748499526100451a.pdf/mitigating_emerging_and_largescale_risks.pdf"
         }
       ],
       "provenance": "Added at the owner’s request on 2026-12-07, with [Editorial] display prefix, separate publication page, DOI and owner-supplied PDF; no SSRN placeholder."
