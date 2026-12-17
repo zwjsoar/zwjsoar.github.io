@@ -233,17 +233,12 @@ for inst,starts,n in [(1,[2,11,20,29],8),(38,[39,42,45,48],2),(51,[52,54,56,58],
 raw_qmd('teaching/index.qmd','TEACHING',teach)
 raw_qmd('miscellaneous/index.qmd','MISCELLANEOUS',blocks(PAGES['miscellaneous']['blocks'][1:],'miscellaneous'))
 raw_qmd('news/index.qmd','News','<section class="news-archive" aria-label="All news">'+news_items(2)+'</section>','news-page')
-zh_pdf='/assets/cv/CV_WenjunZhu_ChineseShortVersion.pdf'
-zh='<section class="zh-profile"><p><a href="'+zh_pdf+'">中文简历（简版，PDF，3 页）</a> · <a href="/cv/index.html">英文简历</a></p>'
+zh='''<section class="zh-profile">
+<nav class="zh-links" aria-label="简历与学术链接">
+<div><a href="/assets/cv/CV_WenjunZhu_ChineseShortVersion.pdf" type="application/pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>中文简历（简版）<small>PDF</small></a><a href="/cv/index.html">英文简历</a></div>
+<div><a href="/publications/index.html">发表论文</a><a href="/working-papers/index.html">工作论文</a><a href="/index.html" lang="en"><i class="bi bi-globe" aria-hidden="true"></i>English</a></div>
+</nav>'''
 zh+=''.join('<p>'+biography_paragraph(p,PERSON.get('chinese_links',[]))+'</p>' for p in PERSON['chinese_paragraphs'])
-zh+='<p><a href="/publications/index.html">发表论文</a> · <a href="/working-papers/index.html">工作论文</a> · <a href="/index.html">English</a></p></section>'
-zh+='<section aria-label="中文简历预览"><h2>中文简历（简版）</h2>'
-import subprocess
-zh_dir=S/'zh'
-zh_dir.mkdir(exist_ok=True)
-subprocess.run(['pdftoppm','-scale-to','1800','-png',str(S/zh_pdf.lstrip('/')),str(zh_dir/'cv-zh')],check=True)
-for page in range(1,4):
- zh+=f'<a href="{zh_pdf}#page={page}"><img loading="lazy" src="/zh/cv-zh-{page}.png" width="1273" height="1800" style="display:block;width:100%;height:auto;border:1px solid #ddd;margin-bottom:1rem" alt="朱文君中文简历（简版）第 {page} 页，点击打开 PDF"></a>'
 zh+='</section>'
 raw_qmd('zh/index.qmd','个人简介',zh,lang='zh-Hans',header_extra='<script type="application/ld+json">'+json.dumps(person_json,ensure_ascii=False).replace('</','<\\/')+'</script>',description='朱文君，南洋理工大学南洋商学院长聘副教授。研究气候变化、农业保险、死亡率与长寿风险，以及金融与保险中的统计和人工智能方法。')
 # Each paper is a complete static document; lists are crawlable browse indexes.
