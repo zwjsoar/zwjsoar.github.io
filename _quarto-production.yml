@@ -3,7 +3,4 @@ project:
   post-render: python3 scripts/finalize_production.py
 website:
   page-footer:
-    left: Wenjun Zhu
-    center:
-      - {href: news/index.qmd, text: News}
-    right: ""
+    left: "Wenjun Zhu | Nanyang Business School"
