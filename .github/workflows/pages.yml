@@ -25,10 +25,6 @@ jobs:
         uses: quarto-dev/quarto-actions/setup@8a96df13519ee81fd526f2dfca5962811136661b # v2
         with:
           version: '1.10.18'
-      - name: Set up PDF rendering for the Chinese CV
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends poppler-utils poppler-data fonts-noto-cjk
       - name: Build and validate the allowlisted production artifact
         env:
           REQUEST_PUBLISH: ${{ inputs.publish }}
