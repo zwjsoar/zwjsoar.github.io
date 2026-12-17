@@ -1,8 +1,16 @@
 [
   {
     "target": "assets/cv/CV_WenjunZhu.pdf",
-    "sha256": "0078b7de2f2dbc88074ddcce468e0280fe23cb36132c8ab09243d3bcc93f7fd1",
-    "usage": "Owner-selected CV; only PDF allowed in local build"
+    "sha256": "38c430cd9a0507f04351f7ed377fd8c42a90a63067657348a446580ddcde055c",
+    "usage": "English CV"
+  },
+  {
+    "target": "assets/cv/CV_WenjunZhu_ChineseShortVersion.pdf",
+    "sha256": "6ad26316a53b60712bea01de12ad758a5d6e9245ecf3eeec4371860b37c5c6d3",
+    "usage": "Short Chinese CV",
+    "owner_approved_document_pdf": true,
+    "document_id": "cv-zh-short",
+    "pdf_role": "archival_document"
   },
   {
     "target": "assets/profile/profile.png",
