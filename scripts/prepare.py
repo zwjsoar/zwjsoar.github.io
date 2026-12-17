@@ -238,7 +238,13 @@ zh='<section class="zh-profile"><p><a href="'+zh_pdf+'">中文简历（简版，
 zh+=''.join('<p>'+biography_paragraph(p,PERSON.get('chinese_links',[]))+'</p>' for p in PERSON['chinese_paragraphs'])
 zh+='<p><a href="/publications/index.html">发表论文</a> · <a href="/working-papers/index.html">工作论文</a> · <a href="/index.html">English</a></p></section>'
 zh+='<section aria-label="中文简历预览"><h2>中文简历（简版）</h2>'
-zh+='<object data="..'+zh_pdf+'" type="application/pdf" title="朱文君中文简历（简版）" style="width:100%;height:80vh"><a href="'+zh_pdf+'">打开中文简历（PDF）</a></object></section>'
+import subprocess
+zh_dir=S/'zh'
+zh_dir.mkdir(exist_ok=True)
+subprocess.run(['pdftoppm','-scale-to','1800','-png',str(S/zh_pdf.lstrip('/')),str(zh_dir/'cv-zh')],check=True)
+for page in range(1,4):
+ zh+=f'<a href="{zh_pdf}#page={page}"><img loading="lazy" src="/zh/cv-zh-{page}.png" width="1273" height="1800" style="display:block;width:100%;height:auto;border:1px solid #ddd;margin-bottom:1rem" alt="朱文君中文简历（简版）第 {page} 页，点击打开 PDF"></a>'
+zh+='</section>'
 raw_qmd('zh/index.qmd','个人简介',zh,lang='zh-Hans',header_extra='<script type="application/ld+json">'+json.dumps(person_json,ensure_ascii=False).replace('</','<\\/')+'</script>',description='朱文君，南洋理工大学南洋商学院长聘副教授。研究气候变化、农业保险、死亡率与长寿风险，以及金融与保险中的统计和人工智能方法。')
 # Each paper is a complete static document; lists are crawlable browse indexes.
 for rec in PAPERS:
