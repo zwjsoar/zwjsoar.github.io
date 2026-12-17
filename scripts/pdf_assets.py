@@ -4,11 +4,15 @@ import re
 
 def document_pdf_targets(assets):
     """Allow only explicitly selected archival documents, separate from papers."""
+    documents = {
+        'assets/awards/nanyang-awards-2026.pdf': 'nanyang-awards-2026',
+        'assets/cv/CV_WenjunZhu_ChineseShortVersion.pdf': 'cv-zh-short',
+    }
     allowed = set()
     for asset in assets:
         if asset.get('owner_approved_document_pdf') or asset.get('pdf_role') == 'archival_document':
-            if (asset['target'] != 'assets/awards/nanyang-awards-2026.pdf'
-                    or asset.get('document_id') != 'nanyang-awards-2026'
+            if (asset['target'] not in documents
+                    or asset.get('document_id') != documents[asset['target']]
                     or asset.get('pdf_role') != 'archival_document'
                     or asset.get('owner_approved_document_pdf') is not True
                     or asset.get('paper_id')
