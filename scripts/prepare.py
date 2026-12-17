@@ -233,7 +233,12 @@ for inst,starts,n in [(1,[2,11,20,29],8),(38,[39,42,45,48],2),(51,[52,54,56,58],
 raw_qmd('teaching/index.qmd','TEACHING',teach)
 raw_qmd('miscellaneous/index.qmd','MISCELLANEOUS',blocks(PAGES['miscellaneous']['blocks'][1:],'miscellaneous'))
 raw_qmd('news/index.qmd','News','<section class="news-archive" aria-label="All news">'+news_items(2)+'</section>','news-page')
-zh='<section class="zh-profile">'+''.join('<p>'+biography_paragraph(p,PERSON.get('chinese_links',[]))+'</p>' for p in PERSON['chinese_paragraphs'])+'</section><p><a href="/cv/index.html">英文简历</a> · <a href="/publications/index.html">发表论文</a> · <a href="/working-papers/index.html">工作论文</a> · <a href="/index.html">English</a></p>'
+zh_pdf='/assets/cv/CV_WenjunZhu_ChineseShortVersion.pdf'
+zh='<section class="zh-profile"><p><a href="'+zh_pdf+'">中文简历（简版，PDF，3 页）</a> · <a href="/cv/index.html">英文简历</a></p>'
+zh+=''.join('<p>'+biography_paragraph(p,PERSON.get('chinese_links',[]))+'</p>' for p in PERSON['chinese_paragraphs'])
+zh+='<p><a href="/publications/index.html">发表论文</a> · <a href="/working-papers/index.html">工作论文</a> · <a href="/index.html">English</a></p></section>'
+zh+='<section aria-label="中文简历预览"><h2>中文简历（简版）</h2>'
+zh+='<object data="..'+zh_pdf+'" type="application/pdf" title="朱文君中文简历（简版）" style="width:100%;height:80vh"><a href="'+zh_pdf+'">打开中文简历（PDF）</a></object></section>'
 raw_qmd('zh/index.qmd','个人简介',zh,lang='zh-Hans',header_extra='<script type="application/ld+json">'+json.dumps(person_json,ensure_ascii=False).replace('</','<\\/')+'</script>',description='朱文君，南洋理工大学南洋商学院长聘副教授。研究气候变化、农业保险、死亡率与长寿风险，以及金融与保险中的统计和人工智能方法。')
 # Each paper is a complete static document; lists are crawlable browse indexes.
 for rec in PAPERS:
