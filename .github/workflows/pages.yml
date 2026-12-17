@@ -27,10 +27,8 @@ jobs:
           version: '1.10.18'
       - name: Set up PDF rendering for the Chinese CV
         run: |
-          if ! command -v pdftoppm >/dev/null; then
-            sudo apt-get update
-            sudo apt-get install -y --no-install-recommends poppler-utils
-          fi
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends poppler-utils poppler-data fonts-noto-cjk
       - name: Build and validate the allowlisted production artifact
         env:
           REQUEST_PUBLISH: ${{ inputs.publish }}
