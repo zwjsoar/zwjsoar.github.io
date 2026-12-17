@@ -1,7 +1,6 @@
 website:
   page-footer:
-    left: Wenjun Zhu
+    left: "Wenjun Zhu | Nanyang Business School"
     center:
-      - {href: news/index.qmd, text: News}
       - {href: review/index.qmd, text: Review notes}
     right: Local preview · Not published
