@@ -42,7 +42,7 @@ def main():
   if hashlib.sha256(src.read_bytes()).hexdigest()!=asset['sha256']:raise SystemExit('Selected asset hash changed: '+str(rel))
   dest=stage/rel;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(src,dest)
  # JSON is valid YAML; this override exists only in the temporary checkout.
- profile={'project':{'output-dir':'_site-production','post-render':'python3 scripts/finalize_production.py'},'website':{'site-url':base,'page-footer':{'left':'Wenjun Zhu','center':[{'href':'news/index.qmd','text':'News'}],'right':''}}}
+ profile={'project':{'output-dir':'_site-production','post-render':'python3 scripts/finalize_production.py'},'website':{'site-url':base,'page-footer':{'left':'Wenjun Zhu | Nanyang Business School'}}}
  (stage/'_quarto-production.yml').write_text(json.dumps(profile,ensure_ascii=False,indent=2))
  env=dict(os.environ,ACADEMIC_STAGED_BUILD='1',ACADEMIC_SITE_URL=base,ACADEMIC_TEST_BUILD='1' if fixture else '0')
  subprocess.run(['quarto','render','--profile','production'],cwd=stage,env=env,check=True)
