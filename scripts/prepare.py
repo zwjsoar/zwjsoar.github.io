@@ -235,7 +235,7 @@ raw_qmd('miscellaneous/index.qmd','MISCELLANEOUS',blocks(PAGES['miscellaneous'][
 raw_qmd('news/index.qmd','News','<section class="news-archive" aria-label="All news">'+news_items(2)+'</section>','news-page')
 zh='''<section class="zh-profile">
 <nav class="zh-links" aria-label="简历与学术链接">
-<div><a href="/assets/cv/CV_WenjunZhu_ChineseShortVersion.pdf" type="application/pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>中文简历（简版）<small>PDF</small></a><a href="/cv/index.html">英文简历</a></div>
+<div><a href="/assets/cv/CV_WenjunZhu_ChineseShortVersion.pdf" type="application/pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>中文简历（简版）</a><a href="/cv/index.html">英文简历</a></div>
 <div><a href="/publications/index.html">发表论文</a><a href="/working-papers/index.html">工作论文</a><a href="/index.html" lang="en"><i class="bi bi-globe" aria-hidden="true"></i>English</a></div>
 </nav>'''
 zh+=''.join('<p>'+biography_paragraph(p,PERSON.get('chinese_links',[]))+'</p>' for p in PERSON['chinese_paragraphs'])
