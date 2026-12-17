@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-11-02",
+  "updated_on": "2026-12-17",
   "sort_rule": "Reverse chronological by confirmed event/announcement date; year-only entries retain year precision and assert no month/day.",
   "entries": [
     {
@@ -18,6 +18,34 @@
       "source_note": "Upcoming keynote, dates and conference link supplied by owner.",
       "category": "Talk",
       "title": "ASTIN keynote"
+    },
+    {
+      "date_precision": "month",
+      "visible": true,
+      "recorded_on": "2026-12-17",
+      "label": null,
+      "id": "nbs-research-excellence-award-2026",
+      "date": "2026-12",
+      "display_date": "December 2026",
+      "date_kind": "announcement",
+      "category": "Award",
+      "title": "NBS Research Excellence Award",
+      "text": "Received the 2026 Research Excellence Award from Nanyang Business School (NBS)."
+    },
+    {
+      "date_precision": "month",
+      "visible": true,
+      "recorded_on": "2026-12-17",
+      "label": null,
+      "id": "aas-editorial-2026",
+      "date": "2026-11",
+      "display_date": "November 2026",
+      "date_kind": "publication",
+      "category": "Editorial",
+      "title": "Annals of Actuarial Science special issue",
+      "text": "Our editorial introduces the special issue “Mitigating emerging and large-scale risks”.",
+      "inline_link_text": "Mitigating emerging and large-scale risks",
+      "url": "https://www.cambridge.org/core/journals/annals-of-actuarial-science/issue/mitigating-emerging-and-largescale-risks/3C8F53E08D26C86A6E3F5E483A388A52"
     },
     {
       "id": "nanyang-research-award-young-investigator-2026",
